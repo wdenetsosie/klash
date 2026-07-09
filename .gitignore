@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.db
+*.pem
+*_private_key*
+.DS_Store
+*.egg-info/
